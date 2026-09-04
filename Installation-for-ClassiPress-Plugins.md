@@ -1,47 +1,60 @@
-# Installation for ClassiPress Plugins
+Fiuu Wordpress ClassiPress Plugin
+=====================
 
-## Which version to use
+Fiuu Plugin for Wordpress ClassiPress Shopping Cart is developed by Fiuu technical team.
 
-| Branch | Plugin folder | Status |
-|---|---|---|
-| [`classipress1.0_normal`](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_ClassiPress/tree/classipress1.0_normal) | `classipress1.0_normal/` | **Recommended** — actively maintained |
-| [`main`](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_ClassiPress) | `classipress_molpay_normal/` | Legacy source copy, kept for reference |
+Notes
+-----
+Fiuu is not responsible for any problems that might arise from the use of this module.
+Use at your own risk. Please backup any critical data before proceeding. For any query or
+assistance, please email support@fiuu.com
 
-Always install from the branch above, not from a prebuilt zip file found elsewhere. Standalone zips go stale — outdated script, missing security hardening — while the repo branch is the version we actively maintain.
+Downloads
+---------
+* [WP ClassiPress Fiuu Normal Plugin](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_ClassiPress)
 
-> **Note:** a standalone zip labeled "v1.1" was previously distributed separately from this repo. It contains no code changes beyond a callback URL correction, and is byte-identical to the `main` branch's `classipress_molpay_normal/` folder above — it is not a newer or different version. If you have that zip, `main` already contains everything in it.
+*Note: a separately-distributed zip labeled "v1.1" is identical to this repo's `main` branch — not a newer version.*
 
-## Step 1 — Get the plugin code
+Installation
+-------------
+1. Download this plugin from the repository above (`Code` > `Download ZIP`, or `git clone`) and extract the files. The plugin folder is `classipress_molpay_normal/`.
 
-**Option A — Download ZIP (no git required)**
-1. Go to the [`classipress1.0_normal` branch](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_ClassiPress/tree/classipress1.0_normal).
-2. Click **Code → Download ZIP**.
-3. Unzip it. Inside, find the `classipress1.0_normal/` folder — this is the plugin. (The download also includes the repo's `README.md`; you don't need that part.)
-4. Re-zip just the `classipress1.0_normal/` folder on its own — WordPress expects the plugin folder at the top level of the zip you upload.
+2. Upload or copy that file and folder into your WordPress root folder. (`wp-content` > `plugins` > paste here)
 
-**Option B — Git clone (for developers / easier updates later)**
-```
-git clone --branch classipress1.0_normal https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_ClassiPress.git
-```
-The `classipress1.0_normal/` folder inside is the plugin.
+3. Please ensure the file permission is correct. It's recommended to CHMOD to 775. (Skip this if your WordPress is not hosted in a UNIX environment).
 
-## Step 2 — Install into ClassiPress
+4. Login as ClassiPress Admin, click to `Plugins` menu.
 
-- **Via WP Admin:** Plugins → Add New → Upload Plugin → select the `classipress1.0_normal.zip` you made in Step 1 (Option A) → Install → Activate.
-- **Via FTP/file manager:** Copy the `classipress1.0_normal/` folder directly into your ClassiPress site's `wp-content/plugins/` directory, then activate it from the Plugins admin page.
+5. Find **Classipress MOLPay** in the plugin list. Click `"activate"` to activate the payment gateway. *(Still shows as "MOLPay" — not yet rebranded to Fiuu.)*
 
-## Step 3 — Configure the plugin
+6. Then click the `ClassiPress` > `Gateway` on the left sidebar menu. You will see the activated payment gateway here display as a tab.
 
-1. In the WordPress admin, open the Fiuu/MOLPay payment settings screen.
-2. Enter your **Merchant ID** and **Verify Key**.
-3. Save changes.
+7. Click the `MOLPay Online Payment` tab to configure the back-end configuration. Choose the option to enable/disable the gateway and fill in the Merchant ID and Verify Key field. If you ain't get it, please contact our support.
 
-## Step 4 — Set up your Fiuu Merchant Portal
+8. Save the configuration. Then login to [Fiuu Merchant Portal](https://portal.fiuu.com).
 
-1. Log into the [Fiuu Merchant Portal](https://portal.fiuu.com).
-2. Under Transaction Settings, set the Return URL, Notification URL, and Callback URL to your site's endpoint.
-3. Save.
+9. Click on the `MERCHANT PROFILE` menu. Fill in the URLs:
 
-## Support
+   ```Return URL: already set in scripts```
 
-Submit an issue to [this repository](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_ClassiPress) or email support@fiuu.com.
+   ```Notification URL / Callback URL: your site's homepage, e.g. https://yourdomain.com/```
+
+10. Save the configuration.
+
+Contribution
+------------
+You can contribute to this plugin by sending the pull request to this repository.
+
+Issues
+------------
+Submit issue to this [repository](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_ClassiPress/issues) or email to our support@fiuu.com
+
+Support
+-------
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com
