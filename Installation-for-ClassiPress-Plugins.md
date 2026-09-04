@@ -25,7 +25,7 @@ Installation
 
 4. Login as ClassiPress Admin, click to `Plugins` menu.
 
-5. Find **Classipress MOLPay** in the plugin list. Click `"activate"` to activate the payment gateway. *(Still shows as "MOLPay" — not yet rebranded to Fiuu.)*
+5. Find **Classipress MOLPay** in the plugin list. Click `"activate"` to activate the payment gateway.
 
 6. Then click the `ClassiPress` > `Gateway` on the left sidebar menu. You will see the activated payment gateway here display as a tab.
 
