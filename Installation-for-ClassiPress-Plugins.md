@@ -17,6 +17,8 @@ Downloads
 
 Installation
 -------------
+![Code > Download ZIP](download-zip.png)
+
 1. Download this plugin from the repository above (`Code` > `Download ZIP`, or `git clone`) and extract the files. The plugin folder is `classipress_molpay_normal/`.
 
 2. Upload or copy that file and folder into your WordPress root folder. (`wp-content` > `plugins` > paste here)
